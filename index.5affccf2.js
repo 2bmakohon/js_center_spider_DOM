@@ -1,0 +1,2 @@
+document.addEventListener("DOMContentLoaded",function(){var t=document.querySelector(".wall"),e=document.querySelector(".spider"),o=getComputedStyle(t),a=parseFloat(o.paddingLeft),d=parseFloat(o.paddingTop),n=t.clientWidth-a-parseFloat(o.paddingRight),i=t.clientHeight-d-parseFloat(o.paddingBottom),l=a+(n-e.offsetWidth)/2,p=d+(i-e.offsetHeight)/2;e.style.position="absolute",e.style.left="".concat(l,"px"),e.style.top="".concat(p,"px")});
+//# sourceMappingURL=index.5affccf2.js.map
